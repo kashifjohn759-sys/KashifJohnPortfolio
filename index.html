@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kashif John | Portfolio</title>
+
+  <!-- Bootstrap 5 CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons (for social + skill icons) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <!-- Google Fonts: Space Grotesk (headings), Inter (body), JetBrains Mono (labels/numbers) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+
+  <!-- Our custom stylesheet (loaded AFTER Bootstrap so it can override it) -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ SCROLL PROGRESS BAR ============ -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="#">KJ<span class="dot">.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+
+        <!-- Left: intro text -->
+        <div class="col-lg-6">
+          <p class="eyebrow">Business Analytics &times; Web Development</p>
+          <h1 class="hero-name">Kashif John</h1>
+          <p class="hero-role">
+            <span id="typedRole">Business Analyst</span><span class="cursor">|</span>
+          </p>
+          <p class="hero-summary">
+            BBA student from Karachi with hands-on skills in HTML, CSS, and WordPress,
+            backed by strong MS Office and analytical fundamentals. I like taking messy
+            problems &mdash; whether it's a spreadsheet or a layout &mdash; and making them clear.
+          </p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a href="#projects" class="btn btn-coral">View Projects</a>
+            <a href="#contact" class="btn btn-outline-light">Get In Touch</a>
+          </div>
+          <div class="d-flex gap-3 mt-4 social-row">
+            <a href="mailto:Kashifjohn759@gmail.com" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+            <a href="tel:03430042780" aria-label="Phone"><i class="bi bi-telephone-fill"></i></a>
+            <a href="https://www.linkedin.com/in/kashif-john-778620232?utm_source=share_via&utm_content=profile&utm_medium=member_ios" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <!-- Right: profile photo inside animated blob -->
+        <div class="col-lg-6 text-center position-relative">
+          <div class="blob-wrap mx-auto">
+            <div class="blob"></div>
+            <!--
+              PLACEHOLDER AVATAR: replace the src below with your own photo,
+              e.g. src="profile.jpg", once you add the image file to this folder.
+            -->
+            <img src="Kashifjohn.jpg"
+                 alt="Kashif John profile photo" class="profile-img">
+
+            <!-- Floating skill chips -->
+            <span class="chip chip-1"><i class="bi bi-filetype-html"></i> HTML & CSS</span>
+            <span class="chip chip-2"><i class="bi bi-filetype-css"></i> EXCEL</span>
+            <span class="chip chip-3"><i class="bi bi-wordpress"></i> WordPress</span>
+            <span class="chip chip-4"><i class="bi bi-bar-chart-fill"></i> Analytics</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Scroll cue -->
+    <div class="scroll-cue"><i class="bi bi-chevron-down"></i></div>
+  </header>
+
+  <!-- ============ STATS STRIP ============ -->
+  <section class="stats-strip">
+    <div class="container">
+      <div class="row text-center gy-4">
+        <div class="col-6 col-md-3">
+          <p class="stat-number" data-count="4">0</p>
+          <p class="stat-label">Certifications</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <p class="stat-number" data-count="1">0</p>
+          <p class="stat-label">Year, Sales Role</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <p class="stat-number" data-count="3">0</p>
+          <p class="stat-label">Core Tools</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <p class="stat-number" data-count="100">0</p>
+          <p class="stat-label">% Dedication</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section">
+    <div class="container">
+      <p class="section-label">About Me</p>
+      <h2 class="section-title">Where analytics meets design</h2>
+      <div class="row gy-4">
+        <div class="col-lg-6 reveal">
+          <p class="lead-text">
+            I'm currently completing my Bachelor of Business Administration (BBA), building
+            on an Intermediate in Commerce and a Matric in Science. Alongside my studies,
+            I picked up web design fundamentals through a dedicated course at Aptech,
+            and computer/MS Office skills through ACIT.
+          </p>
+        </div>
+        <div class="col-lg-6 reveal">
+          <p class="lead-text">
+            I'm looking for an Job where I can apply both sides of what I've
+            learned &mdash; the analytical thinking from my business degree, and the
+            practical build skills from my web design training &mdash; inside a real
+            software house, multinational company, or analytics team.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" class="section section-dark">
+    <div class="container">
+      <p class="section-label">Skills</p>
+      <h2 class="section-title">What I work with</h2>
+
+      <div class="row gy-4">
+        <div class="col-md-6">
+          <div class="skill-row reveal">
+            <div class="skill-head"><span>HTML &amp; CSS</span><span class="skill-pct">80%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-percent="80"></div></div>
+          </div>
+          <div class="skill-row reveal">
+            <div class="skill-head"><span>WordPress</span><span class="skill-pct">85%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-percent="85"></div></div>
+          </div>
+          <div class="skill-row reveal">
+            <div class="skill-head"><span>MS Excel / Office</span><span class="skill-pct">90%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-percent="90"></div></div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="skill-row reveal">
+            <div class="skill-head"><span>Business Analytics</span><span class="skill-pct">85%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-percent="85"></div></div>
+          </div>
+          <div class="skill-row reveal">
+            <div class="skill-head"><span>Communication</span><span class="skill-pct">90%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-percent="90"></div></div>
+          </div>
+          <div class="skill-row reveal">
+            <div class="skill-head"><span>Problem Solving</span><span class="skill-pct">99%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-percent="99"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" class="section">
+    <div class="container">
+      <p class="section-label">Projects</p>
+      <h2 class="section-title">University & Practical Projects</h2>
+      <p class="lead-text mb-4">
+       Turning academic knowledge into practical experience through real-world projects, business challenges, and creative solutions.
+      </p>
+
+      <!-- Filter buttons 
+      <div class="filter-bar mb-4" id="filterBar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="business">Business</button>
+      </div>
+      -->
+
+      <div class="row g-4" id="projectGrid">
+
+        <div class="col-md-6 col-lg-4 project-item" data-category="web">
+          <div class="project-card tilt-card reveal">
+            <div class="project-thumb">01</div>
+            <div class="project-body">
+              <h3>Rewear – Entrepreneurship Project</h3>
+              <p>Built and developed Rewear, a sustainable fashion brand focused on giving pre-loved clothing a second life.Managed branding, design, and business strategy while gaining hands-on entrepreneurial experience.</p>
+              <span class="project-tag">Branding / Entrepreneurship</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item" data-category="web">
+          <div class="project-card tilt-card reveal">
+            <div class="project-thumb">02</div>
+            <div class="project-body">
+              <h3>Tacolicious – Entrepreneurship Project</h3>
+              <p>Developed Tacolicious, Pakistan’s first dessert taco concept, offering crispy or soft shells filled with premium ice cream and customizable toppings as part of a university entrepreneurship project.</p>
+              <span class="project-tag">Marketing </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item" data-category="business">
+          <div class="project-card tilt-card reveal">
+            <div class="project-thumb">03</div>
+            <div class="project-body">
+              <h3>Business Analytics Project</h3>
+              <p>Analyzed datasets using Microsoft Excel by applying clustering, association rules, and linear regression to uncover patterns and generate meaningful business insights.</p>
+              <span class="project-tag">Data Analysis / Excel</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item" data-category="business">
+          <div class="project-card tilt-card reveal">
+            <div class="project-thumb">04</div>
+            <div class="project-body">
+              <h3>Restaurant Marketing Campaign – Project Management</h3>
+              <p>Developed a complete marketing campaign for a restaurant, covering marketing strategy, promotion, and customer engagement as part of a project management course.</p>
+              <span class="project-tag">Marketing Strategy / Project Management</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item" data-category="web">
+          <div class="project-card tilt-card reveal">
+            <div class="project-thumb">05</div>
+            <div class="project-body">
+              <h3>E-Commerce Website – Shopify Project</h3>
+              <p>Designed and developed an e-commerce website using Shopify, focusing on product presentation, website layout, and an easy customer shopping experience.</p>
+              <span class="project-tag">Shopify / E-Commerce</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item" data-category="business">
+          <div class="project-card tilt-card reveal">
+            <div class="project-thumb">06</div>
+            <div class="project-body">
+              <h3>Final Year Research Project – RP1 & RP2</h3>
+              <p>Conducted a research project analyzing a real business problem, identifying key factors, and developing practical recommendations based on research findings.</p>
+              <span class="project-tag">Business Research / Data Analysis</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE + EDUCATION ============ -->
+  <section id="experience" class="section section-dark">
+    <div class="container">
+      <p class="section-label">Experience &amp; Education</p>
+      <h2 class="section-title">The path so far</h2>
+
+      <div class="row gy-5">
+        <div class="col-lg-6">
+          <h3 class="track-title"><i class="bi bi-briefcase-fill"></i> Experience</h3>
+          <div class="timeline">
+            <div class="timeline-item reveal">
+              <span class="timeline-date">Jan 2019 &ndash; Nov 2019</span>
+              <h4>Sales Executive &mdash; Megtools Trading</h4>
+              <p>Explained product features, guided clients through selection, and built lasting customer relationships.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <h3 class="track-title"><i class="bi bi-mortarboard-fill"></i> Education</h3>
+          <div class="timeline">
+            <div class="timeline-item reveal">
+              <span class="timeline-date">In Progress</span>
+              <h4>BBA</h4>
+            </div>
+            <div class="timeline-item reveal">
+              <span class="timeline-date">2017</span>
+              <h4>Intermediate (Commerce) &mdash; St. Patrick College</h4>
+            </div>
+            <div class="timeline-item reveal">
+              <span class="timeline-date">2015</span>
+              <h4>Matric (Science) &mdash; St. Peter and Paul English High School</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="track-title mt-5"><i class="bi bi-patch-check-fill"></i> Certifications</h3>
+      <div class="row g-3 mt-1">
+         <div class="col-md-3 col-6"><div class="cert-chip reveal">ACIT Computer Course <span>2018</span></div></div>
+        <div class="col-md-3 col-6"><div class="cert-chip reveal">Web Designing &mdash; Aptech <span>2019</span></div></div>
+        <div class="col-md-3 col-6"><div class="cert-chip reveal">Amazon Virtual Assistant <span>2022</span></div></div>
+        <div class="col-md-3 col-6"><div class="cert-chip reveal">Trading Course <span>2023</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="row gy-5">
+        <div class="col-lg-5">
+          <p class="section-label">Contact</p>
+          <h2 class="section-title">Let's connect</h2>
+          <p class="lead-text">
+            Exploring career opportunities where I can apply my skills, gain experience, and contribute to business growth.
+          </p>
+          <ul class="contact-list mt-4">
+            <li><i class="bi bi-envelope-fill"></i> Kashifjohn759@gmail.com</li>
+            <li><i class="bi bi-telephone-fill"></i> 0343-0042780</li>
+            <li><i class="bi bi-geo-alt-fill"></i> Karachi, Pakistan</li>
+          </ul>
+          <div class="d-flex gap-3 mt-4 social-row social-row-light">
+            <a href="https://www.linkedin.com/in/kashif-john-778620232?utm_source=share_via&utm_content=profile&utm_medium=member_ios" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            <a href="mailto:Kashifjohn759@gmail.com" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <!-- Front-end only form: validates but does not send email by itself.
+               Connect to a service like Formspree, or a backend, to receive messages. -->
+          <form id="contactForm" class="row g-3" novalidate>
+            <div class="col-md-6">
+              <input type="text" class="form-control" id="name" placeholder="Your name">
+              <div class="error-msg" id="nameError"></div>
+            </div>
+            <div class="col-md-6">
+              <input type="email" class="form-control" id="email" placeholder="Your email">
+              <div class="error-msg" id="emailError"></div>
+            </div>
+            <div class="col-12">
+              <textarea class="form-control" id="message" rows="5" placeholder="Your message"></textarea>
+              <div class="error-msg" id="messageError"></div>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-coral">Send Message</button>
+              <span class="form-success ms-3" id="formSuccess"></span>
+              <a href="Kashif JohnCV.pdf.pdf" download class="btn btn-outline" style="border: 1px solid gray; width: 150px; height: 45px; text-align: center padding: auto;"><strong>Download CV</strong></a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <p class="mb-0">&copy; <span id="year"></span> Kashif John</p>
+      <p class="mb-0 footer-note">Built with HTML, CSS, JavaScript &amp; Bootstrap</p>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button id="backToTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <!-- Bootstrap JS bundle (needed for navbar collapse) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Our custom script -->
+  <script src="script.js"></script>
+</body>
+</html>
